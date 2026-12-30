@@ -1,0 +1,28 @@
+﻿hyOS LAUNCHER: TELA NOVA PARA O PROJETOR HY320
+Sempre em Produção | youtube.com/@sempreemproducao
+
+ANTES, NO PROJETOR
+1. Conecte no mesmo Wi-Fi do computador.
+2. Configurações > Outras configurações > Opções de Desenvolvedor.
+   CUIDADO: do lado tem "Restaurar configurações de fábrica". Esse não.
+3. Em Depuração USB, troque de "Fechar" para "Aberto".
+   Se o seu não tiver esse menu: Configurações > Sobre > aperte 7 vezes em
+   "Número da versão" (ou "Build"), volte e procure Opções do desenvolvedor.
+
+NO COMPUTADOR (Windows)
+4. Descompacte este zip numa pasta.
+5. Dois cliques em INSTALAR.bat e responda as perguntas.
+   O Windows pode avisar que não conhece o programa. Se você baixou do nosso
+   GitHub, clique em Mais informações > Executar assim mesmo. O texto do
+   programa está aberto na pasta "arquivos", para quem quiser ler antes.
+   Se o Windows bloquear sem essa opção, ou se o computador for da empresa,
+   use outro computador. Não precisa desligar a proteção do Windows.
+
+NO FIM
+6. No projetor, volte a Depuração USB para "Fechar".
+
+Para voltar atrás: ligue a depuração e dê dois cliques em DESFAZER.bat.
+Não desative nem apague a tela antiga do projetor.
+Testado num HY320 com Android 11. Use por sua conta e risco.
+
+Feito a partir do HY320 Launcher, de Claudio Segura (licença MIT).
