@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- O fundo (papel de parede) é aplicado em código na raiz -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipChildren="false">
+
+    <!-- Termina acima do dock: os apps somem aos poucos antes de chegar nele -->
+    <dev.hy320.launcher.FadingGrid
+        android:id="@+id/grid"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="106dp"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:descendantFocusability="afterDescendants"
+        android:fadingEdgeLength="50dp"
+        android:paddingStart="38dp"
+        android:paddingTop="18dp"
+        android:paddingEnd="38dp"
+        android:paddingBottom="50dp"
+        android:requiresFadingEdge="vertical" />
+
+    <!-- Nome do atalho do dock em foco: cápsula de vidro com respiro acima do dock -->
+    <dev.hy320.launcher.glass.GlassLayout
+        android:id="@+id/dockHintPill"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="116dp"
+        android:paddingStart="16dp"
+        android:paddingTop="5dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="6dp"
+        android:visibility="invisible"
+        app:glassPill="true">
+
+        <TextView
+            android:id="@+id/dockHint"
+            style="@style/GlassText"
+            android:textSize="14sp" />
+    </dev.hy320.launcher.glass.GlassLayout>
+
+    <!-- Dock fixo no estilo iPad: entradas e ajustes do projetor -->
+    <dev.hy320.launcher.glass.GlassLayout
+        android:id="@+id/dock"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="20dp"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:padding="8dp"
+        android:visibility="gone"
+        app:glassRadius="26dp">
+
+        <LinearLayout
+            android:id="@+id/dockButtons"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:clipChildren="false"
+            android:orientation="horizontal" />
+    </dev.hy320.launcher.glass.GlassLayout>
+
+    <!-- Menus de vidro (Personalizar, opções do app) -->
+    <FrameLayout
+        android:id="@+id/overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" />
+</FrameLayout>

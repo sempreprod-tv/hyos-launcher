@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Topo: relógio grande e data, no estilo da tela do iPad -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="14dp"
+    android:layout_marginTop="4dp"
+    android:layout_marginBottom="10dp"
+    android:focusable="false"
+    android:orientation="vertical">
+
+    <TextClock
+        android:id="@+id/time"
+        style="@style/GlassText"
+        android:fontFamily="sans-serif-light"
+        android:format12Hour="HH:mm"
+        android:format24Hour="HH:mm"
+        android:includeFontPadding="false"
+        android:textSize="54sp" />
+
+    <TextClock
+        android:id="@+id/date"
+        style="@style/GlassText.Secondary"
+        android:layout_marginStart="3dp"
+        android:textSize="16sp" />
+
+    <!-- Tempo que falta no timer de desligar (some sem timer) -->
+    <TextView
+        android:id="@+id/timerLeft"
+        style="@style/GlassText.Secondary"
+        android:layout_marginStart="3dp"
+        android:layout_marginTop="2dp"
+        android:textSize="14sp"
+        android:visibility="gone" />
+</LinearLayout>
