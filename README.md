@@ -19,7 +19,7 @@ Uma tela inicial gratuita para o HY320 (Android 11), com timer para dormir e aju
 
 ## Como instalar
 
-Você precisa de um computador com Windows, no mesmo Wi-Fi do projetor. Escolha um dos dois jeitos.
+Você precisa de um computador no mesmo Wi-Fi do projetor. O jeito do vídeo é o 1, pelo Claude, no Windows ou no Mac. O jeito 2 é só para Windows.
 
 ### Jeito 1: pedir para o Claude
 
@@ -39,7 +39,7 @@ Me pergunta antes de mudar qualquer coisa e não apaga a tela original.
 
 3. Responda o que ele perguntar.
 
-### Jeito 2: dois cliques, de graça
+### Jeito 2: dois cliques, de graça (só Windows)
 
 1. No projetor, abra **Configurações > Outras configurações > Opções de Desenvolvedor**. Cuidado: do lado fica "Restaurar configurações de fábrica". Esse não.
 2. Em **Depuração USB**, troque de "Fechar" para "Aberto".
@@ -86,9 +86,9 @@ Roteiro para o assistente que vai instalar isto para alguém. A pessoa pode não
 
 1. Conte o que vai mudar: um aplicativo novo de tela inicial, três permissões dele e a escolha da tela padrão. Pergunte se pode seguir.
 2. Peça para a pessoa abrir, no projetor, **Configurações > Outras configurações > Opções de Desenvolvedor > Depuração USB** e trocar para "Aberto". Avise do botão ao lado, que restaura de fábrica. Se o menu não existir: **Sobre o dispositivo**, OK 7 vezes em "Número da versão".
-3. Veja se há `adb` no computador. Se não houver, a versão oficial é o [Platform Tools, do Google](https://developer.android.com/tools/releases/platform-tools). Mostre os termos e só baixe com o OK da pessoa.
+3. Veja se há `adb` no computador. Se não houver, a versão oficial é o [Platform Tools, do Google](https://developer.android.com/tools/releases/platform-tools). Tem versão para Windows e para Mac: use a do computador da pessoa. Mostre os termos e só baixe com o OK dela.
 4. Baixe este projeto. O aplicativo pronto é `instalador/arquivos/tela-nova.apk`.
-5. Conecte com `adb connect IP:5555`. O IP aparece em **Configurações > Rede**; a função `Acha-Projetor`, em `instalador/arquivos/instalar.ps1`, mostra como procurar na rede. Na parede aparece um aviso: a pessoa marca "Sempre" e permite.
+5. Conecte com `adb connect IP:5555`. O IP aparece em **Configurações > Rede**; a função `Acha-Projetor`, em `instalador/arquivos/instalar.ps1`, mostra como procurar na rede (é um script de Windows; no Mac, use o IP da tela). No Mac pode aparecer um pedido de acesso à rede local: a pessoa precisa permitir. Na parede aparece um aviso: a pessoa marca "Sempre" e permite.
 6. Confira o aparelho. O esperado é `HY320` e `30`. Se for outro, diga que não foi testado e pergunte se ela quer parar.
 
 ```
@@ -118,7 +118,7 @@ adb -s IP:5555 shell input keyevent KEYCODE_HOME
 
 ## Avisos
 
-Testado num HY320 com Android 11. Não testamos no HY300 nem no HY320 Mini. Projeto independente, sem ligação com o fabricante do projetor nem com o HyperOS da Xiaomi. Use por sua conta e risco.
+Testado num HY320 com Android 11, instalando pelo Windows. No Mac ainda não testamos. Não testamos no HY300 nem no HY320 Mini. Projeto independente, sem ligação com o fabricante do projetor nem com o HyperOS da Xiaomi. Use por sua conta e risco.
 
 ## Créditos
 
